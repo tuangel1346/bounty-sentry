@@ -4,23 +4,23 @@ Scores are triage signals, not payment guarantees.
 
 | Score | Reward | Repository | Competition | Warnings |
 |---:|---:|---|---:|---|
-| 93 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6360) | 3 comments | None detected |
-| 89 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6366) | 4 comments | None detected |
-| 89 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6364) | 4 comments | None detected |
-| 89 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6365) | 4 comments | None detected |
-| 85 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6363) | 5 comments | None detected |
-| 85 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6362) | 5 comments | None detected |
-| 85 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6361) | 5 comments | None detected |
-| 81 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6368) | 6 comments | None detected |
-| 67 | $10 | [auscaster/frantic-board](https://github.com/auscaster/frantic-board/issues/615) | 2 comments | repository is under 180 days old |
-| 32 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6369) | 12 comments | high competition |
-| -14 | Unverified | [hanzoai/engine](https://github.com/hanzoai/engine/issues/53) | 1 comments | issue already assigned |
-| -14 | Unverified | [hanzoai/engine](https://github.com/hanzoai/engine/issues/58) | 1 comments | issue already assigned |
-| -14 | Unverified | [hanzoai/engine](https://github.com/hanzoai/engine/issues/57) | 1 comments | issue already assigned |
-| -14 | Unverified | [hanzoai/engine](https://github.com/hanzoai/engine/issues/49) | 1 comments | issue already assigned |
-| -14 | Unverified | [hanzoai/engine](https://github.com/hanzoai/engine/issues/59) | 1 comments | issue already assigned |
-| -14 | Unverified | [hanzoai/engine](https://github.com/hanzoai/engine/issues/55) | 1 comments | issue already assigned |
-| -18 | Unverified | [hanzoai/ml](https://github.com/hanzoai/ml/issues/41) | 1 comments | issue already assigned |
-| -18 | Unverified | [hanzoai/ml](https://github.com/hanzoai/ml/issues/42) | 1 comments | issue already assigned |
-| -23 | $150 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409) | 3 comments | repository is under 180 days old |
-| -27 | $175 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410) | 4 comments | repository is under 180 days old |
+| 101 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6440) | 1 comments | None detected |
+| 101 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6439) | 1 comments | None detected |
+| 101 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6438) | 1 comments | None detected |
+| 101 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6441) | 1 comments | None detected |
+| 97 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6443) | 2 comments | None detected |
+| 97 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/5744) | 2 comments | None detected |
+| 97 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/5739) | 2 comments | None detected |
+| 93 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6447) | 3 comments | None detected |
+| 93 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6445) | 3 comments | None detected |
+| 93 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6442) | 3 comments | None detected |
+| 93 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6444) | 3 comments | None detected |
+| 89 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6446) | 4 comments | None detected |
+| 89 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6367) | 4 comments | None detected |
+| -11 | $975 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420) | 2 comments | repository is under 180 days old |
+| -24 | Unverified | [relayhop/sn-monetization-runtime](https://github.com/relayhop/sn-monetization-runtime/issues/1459) | 1 comments | fewer than 10 stars |
+| -28 | Unverified | [relayhop/sn-monetization-runtime](https://github.com/relayhop/sn-monetization-runtime/issues/1460) | 2 comments | fewer than 10 stars |
+| -28 | Unverified | [hanzoai/index](https://github.com/hanzoai/index/issues/23) | 2 comments | fewer than 10 stars |
+| -28 | Unverified | [relayhop/sn-monetization-runtime](https://github.com/relayhop/sn-monetization-runtime/issues/1461) | 2 comments | fewer than 10 stars |
+| -76 | Unverified | [hanzoai/benchmarks](https://github.com/hanzoai/benchmarks/issues/7) | 1 comments | fewer than 10 stars, repository is under 180 days old, issue already assigned |
+| -76 | Unverified | [hanzoai/enso](https://github.com/hanzoai/enso/issues/1) | 1 comments | fewer than 10 stars, repository is under 180 days old, issue already assigned |
