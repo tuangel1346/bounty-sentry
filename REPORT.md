@@ -4,23 +4,23 @@ Scores are triage signals, not payment guarantees.
 
 | Score | Reward | Repository | Competition | Warnings |
 |---:|---:|---|---:|---|
-| 101 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6787) | 1 comments | None detected |
-| 54 | Unverified | [SPLURT-Station/S.P.L.U.R.T-tg](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1470) | 4 comments | None detected |
-| 18 | $5,000 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518) | 0 comments | repository is under 180 days old |
-| -8 | $430 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516) | 0 comments | repository is under 180 days old |
-| -10 | $200 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505) | 0 comments | repository is under 180 days old |
-| -12 | $50 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4517) | 0 comments | repository is under 180 days old |
-| -12 | $50 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4515) | 0 comments | repository is under 180 days old |
-| -12 | $430 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498) | 1 comments | repository is under 180 days old |
-| -15 | $150 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4503) | 1 comments | repository is under 180 days old |
-| -16 | $50 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4514) | 1 comments | repository is under 180 days old |
-| -20 | $5,000 | [saidanihocine063-lab/floky-board](https://github.com/saidanihocine063-lab/floky-board/issues/55) | 0 comments | fewer than 10 stars, repository is under 180 days old |
-| -54 | $50 | [saidanihocine063-lab/floky-board](https://github.com/saidanihocine063-lab/floky-board/issues/61) | 1 comments | fewer than 10 stars, repository is under 180 days old |
-| -54 | $50 | [saidanihocine063-lab/floky-board](https://github.com/saidanihocine063-lab/floky-board/issues/59) | 1 comments | fewer than 10 stars, repository is under 180 days old |
-| -58 | $50 | [digitopia376-sketch/bounty-board](https://github.com/digitopia376-sketch/bounty-board/issues/73) | 2 comments | fewer than 10 stars, repository is under 180 days old |
-| -62 | $430 | [saidanihocine063-lab/floky-board](https://github.com/saidanihocine063-lab/floky-board/issues/57) | 4 comments | fewer than 10 stars, repository is under 180 days old |
-| -62 | $50 | [digitopia376-sketch/bounty-board](https://github.com/digitopia376-sketch/bounty-board/issues/70) | 3 comments | fewer than 10 stars, repository is under 180 days old |
-| -83 | $50 | [saidanihocine063-lab/floky-board](https://github.com/saidanihocine063-lab/floky-board/issues/56) | 2 comments | fewer than 10 stars, repository is under 180 days old, issue already assigned |
-| -131 | Unverified | [hanzoai/research](https://github.com/hanzoai/research/issues/6) | 15 comments | fewer than 10 stars, repository is under 180 days old, high competition |
-| -258 | Unverified | [siccfo/sic-escrow](https://github.com/siccfo/sic-escrow/issues/26) | 46 comments | fewer than 10 stars, repository is under 180 days old, high competition |
-| -450 | Unverified | [siccfo/sic-escrow](https://github.com/siccfo/sic-escrow/issues/24) | 94 comments | fewer than 10 stars, repository is under 180 days old, high competition |
+| 18 | $5,000 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527) | 0 comments | repository is under 180 days old |
+| 8 | $2,000 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4526) | 0 comments | repository is under 180 days old |
+| -11 | $925 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431) | 2 comments | repository is under 180 days old |
+| -11 | $925 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432) | 2 comments | repository is under 180 days old |
+| -11 | $925 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433) | 2 comments | repository is under 180 days old |
+| -11 | $100 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4525) | 0 comments | repository is under 180 days old |
+| -12 | $50 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528) | 0 comments | repository is under 180 days old |
+| -17 | $300 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490) | 2 comments | repository is under 180 days old |
+| -17 | $300 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489) | 2 comments | repository is under 180 days old |
+| -18 | $200 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4488) | 2 comments | repository is under 180 days old |
+| -19 | $150 | [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4487) | 2 comments | repository is under 180 days old |
+| -53 | $100 | [Directcode2/floky-board](https://github.com/Directcode2/floky-board/issues/114) | 1 comments | fewer than 10 stars, repository is under 180 days old |
+| -53 | $0 | [bshelby88/raen-bounties](https://github.com/bshelby88/raen-bounties/issues/38) | 1 comments | fewer than 10 stars, repository is under 180 days old |
+| -53 | Unverified | [Fishers-Founders-United/Swapatron5000](https://github.com/Fishers-Founders-United/Swapatron5000/issues/100) | 1 comments | fewer than 10 stars, repository is under 180 days old |
+| -66 | Unverified | [janzeerOrg/janzeer-sdk-python](https://github.com/janzeerOrg/janzeer-sdk-python/issues/16) | 4 comments | fewer than 10 stars, repository is under 180 days old |
+| -131 | Unverified | [hanzoai/research](https://github.com/hanzoai/research/issues/9) | 15 comments | fewer than 10 stars, repository is under 180 days old, high competition |
+| -143 | Unverified | [janzeerOrg/janzeer-docs](https://github.com/janzeerOrg/janzeer-docs/issues/1) | 17 comments | fewer than 10 stars, repository is under 180 days old, high competition |
+| -202 | Unverified | [siccfo/sic-escrow](https://github.com/siccfo/sic-escrow/issues/25) | 32 comments | fewer than 10 stars, repository is under 180 days old, high competition |
+| -290 | Unverified | [siccfo/sic-escrow](https://github.com/siccfo/sic-escrow/issues/26) | 54 comments | fewer than 10 stars, repository is under 180 days old, high competition |
+| -494 | Unverified | [siccfo/sic-escrow](https://github.com/siccfo/sic-escrow/issues/24) | 105 comments | fewer than 10 stars, repository is under 180 days old, high competition |
