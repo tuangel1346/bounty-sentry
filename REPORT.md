@@ -4,23 +4,23 @@ Scores are triage signals, not payment guarantees.
 
 | Score | Reward | Repository | Competition | Warnings |
 |---:|---:|---|---:|---|
-| 97 | $0 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet/issues/6900) | 2 comments | None detected |
-| -20 | Unverified | [relayhop/sn-monetization-runtime](https://github.com/relayhop/sn-monetization-runtime/issues/1495) | 0 comments | fewer than 10 stars |
-| -20 | Unverified | [relayhop/sn-monetization-runtime](https://github.com/relayhop/sn-monetization-runtime/issues/1494) | 0 comments | fewer than 10 stars |
-| -20 | Unverified | [relayhop/sn-monetization-runtime](https://github.com/relayhop/sn-monetization-runtime/issues/1493) | 0 comments | fewer than 10 stars |
-| -20 | Unverified | [relayhop/sn-monetization-runtime](https://github.com/relayhop/sn-monetization-runtime/issues/1492) | 0 comments | fewer than 10 stars |
-| -20 | Unverified | [relayhop/sn-monetization-runtime](https://github.com/relayhop/sn-monetization-runtime/issues/1491) | 0 comments | fewer than 10 stars |
-| -20 | Unverified | [relayhop/sn-monetization-runtime](https://github.com/relayhop/sn-monetization-runtime/issues/1490) | 0 comments | fewer than 10 stars |
-| -20 | Unverified | [relayhop/sn-monetization-runtime](https://github.com/relayhop/sn-monetization-runtime/issues/1489) | 0 comments | fewer than 10 stars |
-| -24 | Unverified | [hanzoai/ml](https://github.com/hanzoai/ml/issues/97) | 3 comments | issue already assigned |
-| -51 | $300 | [digitopia376-sketch/bounty-board](https://github.com/digitopia376-sketch/bounty-board/issues/63) | 1 comments | fewer than 10 stars, repository is under 180 days old |
-| -53 | $100 | [XHToken/spark-ace-harness](https://github.com/XHToken/spark-ace-harness/issues/7) | 26 comments | repository is under 180 days old, high competition |
-| -58 | Unverified | [decentralpark1/optgrove](https://github.com/decentralpark1/optgrove/issues/5) | 2 comments | fewer than 10 stars, repository is under 180 days old |
-| -62 | Unverified | [janzeerOrg/janzeer-node](https://github.com/janzeerOrg/janzeer-node/issues/12) | 3 comments | fewer than 10 stars, repository is under 180 days old |
-| -62 | $5 | [decentralpark1/bounty-argreed](https://github.com/decentralpark1/bounty-argreed/issues/2) | 3 comments | fewer than 10 stars, repository is under 180 days old |
-| -70 | $5 | [dmarzzz/bounty-flagstem](https://github.com/dmarzzz/bounty-flagstem/issues/5) | 5 comments | fewer than 10 stars, repository is under 180 days old |
-| -84 | Unverified | [hanzoai/benchmarks](https://github.com/hanzoai/benchmarks/issues/3) | 3 comments | fewer than 10 stars, repository is under 180 days old, issue already assigned |
-| -108 | Unverified | [hanzoai/benchmarks](https://github.com/hanzoai/benchmarks/issues/8) | 9 comments | fewer than 10 stars, repository is under 180 days old, issue already assigned |
-| -108 | Unverified | [hanzoai/cyber](https://github.com/hanzoai/cyber/issues/6) | 2 comments | repository is a fork, fewer than 10 stars, repository is under 180 days old, issue already assigned |
-| -139 | Unverified | [hanzoai/research](https://github.com/hanzoai/research/issues/7) | 17 comments | fewer than 10 stars, repository is under 180 days old, high competition |
-| -482 | Unverified | [siccfo/sic-escrow](https://github.com/siccfo/sic-escrow/issues/111) | 102 comments | fewer than 10 stars, repository is under 180 days old, high competition |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/26) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/25) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/24) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/23) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/22) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/17) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/21) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/20) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/18) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/19) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/16) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/15) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/14) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -50 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/13) | 0 comments | fewer than 10 stars, repository is under 180 days old |
+| -54 | Unverified | [decentralpark1/bounty-argreed](https://github.com/decentralpark1/bounty-argreed/issues/3) | 1 comments | fewer than 10 stars, repository is under 180 days old |
+| -54 | Unverified | [dmarzzz/argleaf](https://github.com/dmarzzz/argleaf/issues/7) | 1 comments | fewer than 10 stars, repository is under 180 days old |
+| -58 | Unverified | [alwaystrueio/devx-bounties](https://github.com/alwaystrueio/devx-bounties/issues/9) | 2 comments | fewer than 10 stars, repository is under 180 days old |
+| -61 | Unverified | [opencodeiiita/PuppetMon](https://github.com/opencodeiiita/PuppetMon/issues/161) | 3 comments | fewer than 10 stars, repository is under 180 days old |
+| -113 | $100 | [XHToken/spark-ace-harness](https://github.com/XHToken/spark-ace-harness/issues/7) | 41 comments | repository is under 180 days old, high competition |
+| -574 | Unverified | [siccfo/sic-escrow](https://github.com/siccfo/sic-escrow/issues/111) | 125 comments | fewer than 10 stars, repository is under 180 days old, high competition |
